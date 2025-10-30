@@ -1,0 +1,2 @@
+git remote show origin
+git push origin <name_branch>
